@@ -9,7 +9,7 @@
 | 项 | 改动 |
 |---|---|
 | 包名 / 应用名 | `com.por.auto.agent` / PorAuto（代码命名空间仍是 `com.wangzan101.mika`） |
-| 模型服务商 | 新增「PorAuto 网关」预设：`http://120.48.165.190:3425/v1`，OpenAI 兼容，Key 在 App 内填写 |
+| 模型服务商 | 新增「PorAuto 网关」预设：`https://token.q2xx.cc/v1`，OpenAI 兼容，Key 在 App 内填写 |
 | 旧版升级 | 从 0.4 的本地配置导入协议、地址、模型和加密 Key；已有新版服务商配置时不覆盖 |
 | 检查更新 | 从 GitHub Releases 改为 por-auto 后端 `/latest` + `/latest.apk`，按 `versionCode` 比较，下载后校验大小、SHA-256、包名、版本号和签名 |
 | 运行日志上报 | `porauto/PorAutoReport.kt`：任务结束时上报目标和步骤到 `/api/runs`；可在设置里关闭，失败下次启动补传 |

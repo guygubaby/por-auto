@@ -86,8 +86,8 @@ object ProviderPresets {
         ProviderPreset("Groq", ProviderConfig.Kind.OpenAiCompat, "https://api.groq.com/openai/v1", caps(context = 128_000)),
         // por-auto 的第三方模型网关:OpenAI 兼容;Key 在 App 里填。模型从 /v1/models 拉取,拉不到时手填。
         ProviderPreset(
-            "PorAuto 网关", ProviderConfig.Kind.OpenAiCompat, "http://120.48.165.190:3425/v1",
-            caps(context = 128_000), familyTokens = listOf("workbuddy", "deepseek"), plainHttpAllowed = true,
+            "PorAuto 网关", ProviderConfig.Kind.OpenAiCompat, "https://token.q2xx.cc/v1",
+            caps(context = 128_000), familyTokens = listOf("workbuddy", "deepseek"),
         ),
         // 自己机器上跑的:地址是本机的默认端口,跑在电脑上时改成电脑的局域网地址;不要 Key
         ProviderPreset("Ollama", ProviderConfig.Kind.OpenAiCompat, "http://127.0.0.1:11434/v1", caps(), selfHosted = true),
