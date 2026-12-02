@@ -1,6 +1,6 @@
 # 部署与发版（devops）
 
-> 最后核对：2026-12-02。当前 APK：`0.5.3` / `versionCode 22`（Mika 底座）。
+> 最后核对：2026-12-02。当前 APK：`0.5.4` / `versionCode 23`（Mika 底座）。
 > 本文件是部署与发版的入口；Android 细节见 [android/README.md](android/README.md)，后端与数据见 [updates/README.md](updates/README.md)。
 
 ## 1. 资源
@@ -61,7 +61,7 @@ printf '%s' "$INGEST" | pnpm dlx wrangler@latest secret put INGEST_KEY
 
 1. 修改 `android/app/build.gradle.kts`：
    - `versionCode` 必须比线上大（当前是 21）。
-   - `versionName` 不要带 `v`（当前是 `0.5.3`）。
+   - `versionName` 不要带 `v`（当前是 `0.5.4`）。
 2. 提交到 `main`。
 3. 打带说明的 tag 并推送：
 

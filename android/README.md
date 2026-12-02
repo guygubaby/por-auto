@@ -2,7 +2,7 @@
 
 基于 [Mika](https://github.com/wangzan101/Mika)（Apache-2.0，快照 `f8f4be0`）的 PorAuto APK。
 包名沿用 `com.por.auto.agent`，用同一张发布证书覆盖升级老用户；应用名是 PorAuto。
-当前版本为 `0.5.3`（versionCode 22）；PorAuto 网关预设改用新地址 `https://token.q2xx.cc/v1`。
+当前版本为 `0.5.4`（versionCode 23）；PorAuto 网关预设改用新地址 `https://token.q2xx.cc/v1`，应用的后端域名改为 `https://qf.sadddaa.mjhktyy.com`。
 
 ## 与上游的差异
 
@@ -93,7 +93,7 @@ keyPassword=...
 
 ## 更新
 
-关于页「检查更新」请求 `https://por-auto.guygubaby.top/latest`，下载 `/latest.apk`。
+关于页「检查更新」请求 `https://qf.sadddaa.mjhktyy.com/latest`，下载 `/latest.apk`。
 后端返回的 `versionCode` 必须大于已装版本；下载后校验 `size`、`sha256`、包名、版本号和签名，
 任何一项不符都会删掉安装包。自动更新只在 Wi-Fi 下后台下载，安装前仍会询问。
 

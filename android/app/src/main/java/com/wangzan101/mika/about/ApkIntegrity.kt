@@ -1,5 +1,6 @@
 package com.wangzan101.mika.about
 
+import com.wangzan101.mika.porauto.PorAutoBackend
 import okhttp3.HttpUrl.Companion.toHttpUrl
 import java.io.File
 import java.security.MessageDigest
@@ -21,7 +22,8 @@ class ApkRejected(val reason: Reason) : Exception(reason.name) {
  * 大小与 SHA-256(发布元数据给了才验)、包名、版本号、签名证书。
  */
 internal object ApkIntegrity {
-    private val official = "https://por-auto.guygubaby.top/latest.apk".toHttpUrl()
+    /** 和更新检查用同一个地址,换域名只改 [PorAutoBackend.BASE_URL]。 */
+    private val official = PorAutoBackend.APK_URL.toHttpUrl()
 
     fun requireOfficialUrl(url: String) {
         val parsed = url.toHttpUrl()

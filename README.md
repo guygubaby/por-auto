@@ -1,6 +1,6 @@
 # por-auto
 
-手机 AI 助手：说一句话，AI 看着屏幕把 App 里的事办完。当前交付物是 **PorAuto 0.5.3**，基于 [Mika](https://github.com/wangzan101/Mika)（Apache-2.0）二次开发。
+手机 AI 助手：说一句话，AI 看着屏幕把 App 里的事办完。当前交付物是 **PorAuto 0.5.4**，基于 [Mika](https://github.com/wangzan101/Mika)（Apache-2.0）二次开发。
 
 ## 目录
 
@@ -26,7 +26,7 @@ archive/    旧技术栈与旧 APK 存档，只读保留
 
 ## 后端
 
-`https://por-auto.guygubaby.top` 一个域名同时提供：
+`https://qf.sadddaa.mjhktyy.com` 一个域名同时提供：
 
 - 下载页与管理台（浏览器打开就是下载页，`/runs` 看运行日志）；
 - App 检查更新（`/latest`、`/latest.apk`）；

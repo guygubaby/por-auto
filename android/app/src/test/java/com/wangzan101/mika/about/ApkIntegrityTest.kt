@@ -10,17 +10,19 @@ class ApkIntegrityTest {
     @get:Rule val temp = TemporaryFolder()
 
     @Test fun acceptsOfficialApk() {
-        ApkIntegrity.requireOfficialUrl("https://por-auto.guygubaby.top/latest.apk")
+        ApkIntegrity.requireOfficialUrl("https://qf.sadddaa.mjhktyy.com/latest.apk")
     }
 
     @Test fun rejectsUntrustedDownloads() {
         for (url in listOf(
-            "http://por-auto.guygubaby.top/latest.apk",
-            "https://por-auto.guygubaby.top.evil.test/latest.apk",
+            "http://qf.sadddaa.mjhktyy.com/latest.apk",
+            "https://qf.sadddaa.mjhktyy.com.evil.test/latest.apk",
             "https://evil.test/latest.apk",
-            "https://por-auto.guygubaby.top:8443/latest.apk",
-            "https://user:pass@por-auto.guygubaby.top/latest.apk",
-            "https://por-auto.guygubaby.top/latest.zip",
+            "https://qf.sadddaa.mjhktyy.com:8443/latest.apk",
+            "https://user:pass@qf.sadddaa.mjhktyy.com/latest.apk",
+            "https://qf.sadddaa.mjhktyy.com/latest.zip",
+            // 换域名后旧域名不再算官方地址
+            "https://por-auto.guygubaby.top/latest.apk",
             "https://github.com/wangzan101/Mika/releases/download/v0.2.0/PorAuto.apk",
         )) rejects { ApkIntegrity.requireOfficialUrl(url) }
     }

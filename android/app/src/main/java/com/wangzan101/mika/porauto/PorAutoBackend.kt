@@ -7,7 +7,7 @@ import com.wangzan101.mika.BuildConfig
  * 地址与 `updates/src/index.ts` 的路由一一对应；换域名只需要改这里。
  */
 object PorAutoBackend {
-    const val BASE_URL = "https://por-auto.guygubaby.top"
+    const val BASE_URL = "https://qf.sadddaa.mjhktyy.com"
     const val LATEST_URL = "$BASE_URL/latest"
     const val APK_URL = "$BASE_URL/latest.apk"
     const val RUNS_URL = "$BASE_URL/api/runs"

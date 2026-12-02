@@ -3,6 +3,7 @@ package com.wangzan101.mika.settings
 import com.wangzan101.mika.core.chatgpt.ChatGptAuth
 import com.wangzan101.mika.core.net.LocalHosts
 import com.wangzan101.mika.core.usage.AllowanceSource
+import com.wangzan101.mika.porauto.PorAutoBackend
 import okhttp3.HttpUrl.Companion.toHttpUrlOrNull
 
 internal data class AllowanceRoute(
@@ -48,7 +49,7 @@ internal data class AllowanceRoute(
                 "xAI" -> AllowanceRoute(dashboard = "https://console.x.ai/")
                 "Mistral" -> AllowanceRoute(dashboard = "https://admin.mistral.ai/organization/usage")
                 "Groq" -> AllowanceRoute(dashboard = "https://console.groq.com/settings/billing")
-                "PorAuto 网关" -> AllowanceRoute(dashboard = "https://por-auto.guygubaby.top/")
+                "PorAuto 网关" -> AllowanceRoute(dashboard = PorAutoBackend.DOWNLOAD_PAGE)
                 else -> AllowanceRoute()
             }
         }
